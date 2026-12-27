@@ -1,18 +1,19 @@
 // gomath：一个命令行小数学工具
 //
 // 功能：
-//   1. 计算四则运算表达式（支持 + - * / 和括号），比如  (2+3)*4
-//   2. 质数判断、斐波那契、阶乘、最大公约数（GCD）
+//  1. 计算四则运算表达式（支持 + - * / 和括号），比如  (2+3)*4
+//  2. 质数判断、斐波那契、阶乘、最大公约数（GCD）
 //
 // 全部用标准库实现。重点看 evalExpr —— 它用"递归下降"的方法把字符串表达式算成数字，
 // 这是编译原理里最朴素也最清楚的写法，比一堆正则替换靠谱。
 //
 // 用法：
-//   gomath calc "(2+3)*4"
-//   gomath prime 17
-//   gomath fib 10
-//   gomath fact 5
-//   gomath gcd 12 18
+//
+//	gomath calc "(2+3)*4"
+//	gomath prime 17
+//	gomath fib 10
+//	gomath fact 5
+//	gomath gcd 12 18
 package main
 
 import (
